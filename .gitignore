@@ -1,0 +1,10 @@
+# Segredos e artefatos locais
+*.cnf
+!config/my.cnf.exemplo
+.env
+*.gpg
+*.sql.gz
+/backup/
+*.log
+.DS_Store
+.vscode/
